@@ -84,3 +84,7 @@ class Edge {
 ```
 
 For instance, in the above example, there can not be a node going from an OutputNode to an InputNode.
+
+# Further Reading
+
+See [plugin.ts](https://github.com/2graphic/sinap-core/blob/master/src/plugin.ts) for more information.
