@@ -65,6 +65,7 @@ Width may either be a number for precise control or one of the following strings
 # Graph
 
 - nodes(node[]): All nodes in the graph.
+- edges(edge[]): All edges in the graph.
 
 # Core Semantic Properties
 
